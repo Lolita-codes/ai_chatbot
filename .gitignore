@@ -3,3 +3,4 @@ myenv
 __pycache__
 secrets.toml
 db
+main.ipynb
